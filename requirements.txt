@@ -1,0 +1,4 @@
+requests
+ollama
+langchain
+langgraph
